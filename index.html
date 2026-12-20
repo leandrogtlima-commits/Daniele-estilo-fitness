@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Moda fitness para acompanhar seu ritmo. Conheça a Daniele Estilo Fitness.">
+  <title>Daniele Estilo Fitness | Vista sua força</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Daniele Estilo Fitness - início">
+      <span class="brand-name">Daniele</span>
+      <span class="brand-subtitle">ESTILO FITNESS</span>
+    </a>
+
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a class="current" href="#inicio" aria-current="page">Início</a>
+      <a href="#colecao">Produtos</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="text-button" id="login-open" type="button">Entrar</button>
+      <button class="cart-button" id="cart-open" type="button">
+        <svg class="bag-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M5 8h14l1 13H4L5 8Z" />
+          <path d="M9 9V6a3 3 0 0 1 6 0v3" />
+        </svg>
+        <span class="cart-label">Sacola</span>
+        <span class="cart-count" id="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow">MOVIMENTO É LIBERDADE</p>
+        <h1>Vista sua força.<br><span>Viva seu ritmo.</span></h1>
+        <p class="hero-description">Peças feitas para acompanhar você em cada treino, conquista e novo começo.</p>
+        <a class="button button-dark" href="#colecao">Descubra a coleção <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-art" role="img" aria-label="Composição abstrata em tons terrosos que representa movimento">
+        <div class="hero-shape hero-shape-one"></div>
+        <div class="hero-shape hero-shape-two"></div>
+        <div class="hero-stamp">FEITO<br>PARA<br>MOVER</div>
+        <p class="hero-caption">SEU CORPO<br>SEU CAMINHO</p>
+      </div>
+    </section>
+
+    <section class="categories section-wrap" aria-labelledby="categories-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">ENCONTRE SEU ESTILO</p>
+          <h2 id="categories-title">Vista o que te move</h2>
+        </div>
+        <p>Conforto e personalidade para todos os corpos e todos os ritmos.</p>
+      </div>
+      <div class="category-grid">
+        <a class="category-card category-women" id="feminino" href="#colecao">
+          <span class="category-label">01 / FEMININO</span>
+          <span class="category-title">Movimento<br>com atitude</span>
+          <span class="category-link">Explorar feminino <span aria-hidden="true">↗</span></span>
+        </a>
+        <a class="category-card category-men" id="masculino" href="#colecao">
+          <span class="category-label">02 / MASCULINO</span>
+          <span class="category-title">Performance<br>sem limites</span>
+          <span class="category-link">Explorar masculino <span aria-hidden="true">↗</span></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="collection section-wrap" id="colecao" aria-labelledby="collection-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">ESCOLHAS DA CASA</p>
+          <h2 id="collection-title">Peças para o seu próximo passo</h2>
+        </div>
+        <span class="collection-note">COLEÇÃO ESSENCIAL / 2026</span>
+      </div>
+      <div class="product-grid">
+        <article class="product-card">
+          <div class="product-image product-image-leggings">
+            <img src="images/products/legging-move.jpg" alt="Legging fitness preta em fotografia de estúdio" loading="lazy" decoding="async">
+            <span>01</span>
+          </div>
+          <div class="product-info">
+            <div><h3>Legging Move</h3><p>Feminino · Preto</p></div>
+            <strong>R$ 159,90</strong>
+          </div>
+          <button class="add-button" type="button" data-product="Legging Move" data-price="159.90">Adicionar ao carrinho <span aria-hidden="true">+</span></button>
+        </article>
+        <article class="product-card">
+          <div class="product-image product-image-top">
+            <img src="images/products/top-ritmo.jpg" alt="Top fitness vermelho em fotografia de estúdio" loading="lazy" decoding="async">
+            <span>02</span>
+          </div>
+          <div class="product-info">
+            <div><h3>Top Ritmo</h3><p>Feminino · Terracota</p></div>
+            <strong>R$ 99,90</strong>
+          </div>
+          <button class="add-button" type="button" data-product="Top Ritmo" data-price="99.90">Adicionar ao carrinho <span aria-hidden="true">+</span></button>
+        </article>
+        <article class="product-card">
+          <div class="product-image product-image-shirt">
+            <img src="images/products/camiseta-fluxo.jpg" alt="Camiseta masculina areia em manequim" loading="lazy" decoding="async">
+            <span>03</span>
+          </div>
+          <div class="product-info">
+            <div><h3>Camiseta Fluxo</h3><p>Masculino · Areia</p></div>
+            <strong>R$ 119,90</strong>
+          </div>
+          <button class="add-button" type="button" data-product="Camiseta Fluxo" data-price="119.90">Adicionar ao carrinho <span aria-hidden="true">+</span></button>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand brand-footer" href="#inicio">
+      <span class="brand-name">DANIELE</span>
+      <span class="brand-subtitle">ESTILO FITNESS</span>
+    </a>
+    <p>Vista sua força. Viva seu ritmo.</p>
+    <span>© 2026 Daniele Estilo Fitness</span>
+  </footer>
+
+  <div class="overlay" id="login-modal" hidden>
+    <section class="dialog" role="dialog" aria-modal="true" aria-labelledby="login-title">
+      <button class="dialog-close" type="button" data-close="login-modal" aria-label="Fechar">×</button>
+      <p class="eyebrow">BEM-VINDA(O) DE VOLTA</p>
+      <h2 id="login-title">Entre na sua conta</h2>
+      <form id="login-form">
+        <label for="login-email">E-mail</label>
+        <input id="login-email" name="email" type="email" autocomplete="email" placeholder="voce@email.com" required>
+        <label for="login-password">Senha</label>
+        <input id="login-password" name="password" type="password" autocomplete="current-password" placeholder="Sua senha" required minlength="6">
+        <button class="button button-dark form-submit" type="submit">Entrar</button>
+        <p class="form-message" id="login-message" aria-live="polite"></p>
+      </form>
+      <p class="dialog-note">Área demonstrativa: o login ainda não está conectado a um sistema de contas.</p>
+    </section>
+  </div>
+
+  <div class="overlay" id="cart-panel" hidden>
+    <section class="dialog cart-dialog" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+      <button class="dialog-close" type="button" data-close="cart-panel" aria-label="Fechar">×</button>
+      <p class="eyebrow">SUAS ESCOLHAS</p>
+      <h2 id="cart-title">Carrinho</h2>
+      <div id="cart-items" class="cart-items">
+        <p class="empty-cart">Seu carrinho ainda está vazio.</p>
+      </div>
+      <div class="cart-total"><span>Total</span><strong id="cart-total">R$ 0,00</strong></div>
+      <button class="button button-dark form-submit" id="checkout-button" type="button" disabled>Finalizar pedido</button>
+      <form class="order-form" id="order-form" hidden>
+        <p class="order-intro">Informe seus dados para preparar o pedido no WhatsApp.</p>
+        <label for="order-name">Nome completo</label>
+        <input id="order-name" name="name" type="text" autocomplete="name" placeholder="Seu nome e sobrenome" required minlength="3" maxlength="120">
+        <label for="order-phone">Telefone para contato</label>
+        <input id="order-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(61) 99999-9999" pattern="[0-9+(). -]{8,24}" required>
+        <label for="order-address">Endereço completo para entrega</label>
+        <textarea id="order-address" name="address" autocomplete="street-address" placeholder="Rua, número, complemento, bairro, cidade e CEP" rows="3" required minlength="8" maxlength="300"></textarea>
+        <button class="button button-dark form-submit" type="submit">Preparar pedido e fotos</button>
+        <p class="form-message" id="order-message" aria-live="polite"></p>
+      </form>
+      <section class="order-confirmation" id="order-confirmation" aria-labelledby="order-confirmation-title" hidden>
+        <h3 id="order-confirmation-title">Revise e compartilhe as fotos</h3>
+        <p class="order-intro">As fotos abaixo são as mesmas da vitrine. No menu de compartilhamento, escolha o WhatsApp e confirme o destinatário e o envio.</p>
+        <div class="order-photo-list" id="order-photo-list"></div>
+        <p class="order-intro">Para anexar manualmente, baixe cada foto e depois abra a conversa pelo botão abaixo.</p>
+        <p class="form-message" id="share-message" aria-live="polite"></p>
+        <button class="button button-dark form-submit" id="share-order-button" type="button">Compartilhar pedido e fotos</button>
+        <button class="button order-secondary-button form-submit" id="open-whatsapp-button" type="button">Abrir WhatsApp para anexar as fotos</button>
+        <button class="order-edit-button" id="edit-order-button" type="button">Voltar e editar os dados</button>
+      </section>
+      <p class="form-message" id="cart-message" aria-live="polite"></p>
+    </section>
+  </div>
+</body>
+</html>
